@@ -108,11 +108,3 @@ npm run build
    - `src/lib/formula.ts`
    - `src/hooks/useIdentity.ts`
 
-## Notes for Submission
-
-The assignment asks for:
-
-- Private GitHub repository link
-- Live deployment URL
-- Access granted to `recruitments@trademarkia.com`
-- Form submission: <https://forms.gle/4RpHZpAi8rbG9QCE8>
